@@ -54,20 +54,34 @@
 
 <div align="center">
 
-**Programming**  
+**Programming Languages**  
 ![C, Python, Java, JavaScript](https://skillicons.dev/icons?i=c,py,java,js&theme=dark)
 
-**Frontend**  
+**Frontend Development**  
 ![HTML5, CSS3, JavaScript](https://skillicons.dev/icons?i=html,css,js&theme=dark)
 
-**Backend**  
+**Backend Development**  
 ![Python, Flask](https://skillicons.dev/icons?i=py,flask&theme=dark)
 
 **Database**  
 ![PostgreSQL](https://skillicons.dev/icons?i=postgres&theme=dark)
 
-**Tools**  
-![Git, GitHub, Visual Studio Code](https://skillicons.dev/icons?i=git,github,vscode&theme=dark)
+**Development Tools**  
+![Git, GitHub, VS Code](https://skillicons.dev/icons?i=git,github,vscode&theme=dark)
+
+<br />
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 </div>
 
@@ -119,9 +133,6 @@
       </p>
       <p>Smart event ticketing and venue management platform featuring event discovery, intelligent seat booking, priority-based waiting lists, digital QR tickets, and organizer analytics.</p>
       <p><strong>Tech Stack:</strong> Python, JavaScript, HTML5, CSS3, C, Node.js</p>
-      <p>
-        <img src="https://skillicons.dev/icons?i=py,js,html,css,c,nodejs,sqlite&theme=dark" alt="VenueVault Tech Stack Icons" />
-      </p>
       <p>
         <a href="https://github.com/adiii-design/VenueVault">
           <img src="https://img.shields.io/badge/Repository-VenueVault-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="VenueVault Repository" />

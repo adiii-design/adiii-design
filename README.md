@@ -1,14 +1,18 @@
+![Aditi Khandu Sasane Header](https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:4C1D95,100:8B5CF6&height=200&section=header&text=Aditi%20Khandu%20Sasane&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Computer%20Engineering%20Student%20%7C%20Aspiring%20Software%20Developer&descSize=16&descAlignY=58&animation=fadeIn)
+
 # 👋 Hi, I'm Aditi Khandu Sasane
 
 ### 💻 Computer Engineering Student | Aspiring Software Developer
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=false&vCenter=true&width=600&lines=Computer+Engineering+Student;Aspiring+Software+Developer;Building+Practical+%26+AI+Solutions)](https://github.com/adiii-design)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=false&vCenter=true&width=650&lines=Passionate+About+Technology+%26+Innovation;Frontend+%7C+Backend+%7C+AI-Powered+Applications;Building+Practical+%26+Meaningful+Software)](https://github.com/adiii-design)
 
-![Profile Views](https://komarev.com/ghpvc/?username=adiii-design&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=adiii-design&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge) ![Status](https://img.shields.io/badge/Focus-Full--Stack_%26_AI-1A1B27?style=for-the-badge&color=4C1D95) ![Year](https://img.shields.io/badge/B.E._Computer_Engineering-2nd_Year-1A1B27?style=for-the-badge&color=1A1B27)
 
 ---
 
 ## ✨ About Me
+
+> *"Turning curiosity into clean, practical, and impactful software."*
 
 🎓 I'm a **Second-Year Computer Engineering Student** passionate about technology, programming, and innovation.
 
@@ -23,8 +27,9 @@
 
 | 🎟️ [VenueVault](https://github.com/adiii-design/VenueVault) | ♿ [Accessora AI](https://github.com/adiii-design/Accessora-AI) |
 | :--- | :--- |
-| [![VenueVault](https://img.shields.io/badge/VenueVault-View_Repository-1A1B27?style=for-the-badge&logo=github&logoColor=A78BFA&labelColor=8B5CF6)](https://github.com/adiii-design/VenueVault) | [![Accessora AI](https://img.shields.io/badge/Accessora_AI-View_Repository-1A1B27?style=for-the-badge&logo=github&logoColor=A78BFA&labelColor=8B5CF6)](https://github.com/adiii-design/Accessora-AI) |
+| [![VenueVault](https://img.shields.io/badge/VenueVault-Explore_Repository-1A1B27?style=for-the-badge&logo=github&logoColor=A78BFA&labelColor=8B5CF6)](https://github.com/adiii-design/VenueVault) | [![Accessora AI](https://img.shields.io/badge/Accessora_AI-Explore_Repository-1A1B27?style=for-the-badge&logo=github&logoColor=A78BFA&labelColor=8B5CF6)](https://github.com/adiii-design/Accessora-AI) |
 | **Smart venue management and ticketing platform.** | **AI-powered accessibility-focused web application.** |
+| • Streamlined venue discovery, booking & event ticketing | • Intelligent accessibility assistance for modern web experiences |
 
 ---
 
@@ -52,6 +57,6 @@
 
 ---
 
-### ✨ Code. Create. Innovate. Repeat.
-
 **Thanks for visiting my profile! 💜**
+
+![Code. Create. Innovate. Repeat.](https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:4C1D95,100:1A1B27&height=120&section=footer&text=Code.%20Create.%20Innovate.%20Repeat.&fontSize=20&fontColor=E2E8F0&fontAlignY=70)

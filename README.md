@@ -52,42 +52,24 @@
 <!-- 4. TECH STACK -->
 ## Tech Stack
 
-<table>
-  <tr>
-    <th align="left" width="28%">Category</th>
-    <th align="left" width="72%">Technologies</th>
-  </tr>
-  <tr>
-    <td><strong>Programming</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=c,py,java,js&theme=dark" alt="C, Python, Java, JavaScript" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Frontend</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML5, CSS3, JavaScript" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Backend</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=py,flask&theme=dark" alt="Python, Flask" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Database</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Tools</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, Visual Studio Code" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+**Programming**  
+![C, Python, Java, JavaScript](https://skillicons.dev/icons?i=c,py,java,js&theme=dark)
+
+**Frontend**  
+![HTML5, CSS3, JavaScript](https://skillicons.dev/icons?i=html,css,js&theme=dark)
+
+**Backend**  
+![Python, Flask](https://skillicons.dev/icons?i=py,flask&theme=dark)
+
+**Database**  
+![PostgreSQL](https://skillicons.dev/icons?i=postgres&theme=dark)
+
+**Tools**  
+![Git, GitHub, Visual Studio Code](https://skillicons.dev/icons?i=git,github,vscode&theme=dark)
+
+</div>
 
 ---
 
@@ -180,6 +162,5 @@
 <!-- 8. FOOTER -->
 <div align="center">
   <p><strong>Thanks for visiting my profile!</strong></p>
-  <h3>Code. Create. Innovate. Repeat.</h3>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,35:8B5CF6,70:4C1D95,100:0B0F19&height=115&section=footer&text=Code.%20Create.%20Innovate.%20Repeat.&fontSize=18&fontColor=F8FAFC&fontAlignY=70" width="100%" alt="Footer Banner" />
 </div>

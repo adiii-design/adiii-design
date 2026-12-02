@@ -1,23 +1,80 @@
-# 👋 Hey there! I'm Aditi Khandu Sasane
 
-### 💻 Computer Engineering Student | Aspiring Software Developer | Tech Enthusiast
+<h1 align="center">Hi 👋, I'm Aditi Khandu Sasane</h1>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Exploring+Web+Development;Learning+Something+New+Every+Day;Passionate+About+Technology+%26+Innovation](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=8B5CF6\&center=true\&vCenter=true\&width=650\&lines=Building+Ideas+Into+Reality;Exploring+Web+Development;Learning+Something+New+Every+Day;Passionate+About+Technology+%26+Innovation)" alt="Typing SVG" />
-\</p>
+<h3 align="center">💻 Computer Engineering Student | Aspiring Software Developer</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=adiii-design&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge](https://komarev.com/ghpvc/?username=adiii-design\&label=PROFILE+VIEWS\&color=8B5CF6\&style=for-the-badge)" alt="Profile Views"/>
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Passionate+about+Technology;Building+Creative+Projects;Learning+and+Growing+Every+Day" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=adiii-design&style=for-the-badge&color=8B5CF6" alt="Profile Views" />
+</p>
 
 ---
 
-## ✨ About Me
+## 👩‍💻 About Me
 
-🎓 I'm a **Second-Year Computer Engineering Student** passionate about technology, programming, and innovation.
+- 🎓 Second-Year Computer Engineering Student.
+- 💡 Interested in software development and innovative technologies.
+- 🌱 Currently exploring Full-Stack Development and AI-powered applications.
+- 🚀 Love building projects that solve real-world problems.
+- 🎯 Working towards becoming a skilled Software Engineer.
 
-- 💡 Interested in building practical and meaningful software solutions.
-- 🌱 Continuously learning new technologies and improving my development skills.
+---
+
+## 🛠️ Technologies & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,python,java,html,css,javascript,flask,postgres,git,github,vscode&perline=6" alt="My Skills" />
+</p>
+
+---
+
+## 🚀 My Projects
+
+- 🏛️ **VenueVault** – Smart venue management and ticketing platform.
+- ♿ **Accessora AI** – Accessibility-focused AI web application.
+- 🔍 **A11yLens AI** – Web accessibility analysis project.
+- 🧮 **Expression Conversion Using Stack** – Stack-based expression conversion using C.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=adiii-design&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+</p>
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adiii-design&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=adiii-design&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://linkedin.com/in/aditi-sasane">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="mailto:aditi.ksasane@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail" alt="Gmail" />
+  </a>
+  <a href="https://github.com/adiii-design">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+</p>
+
+---
+
+<h3 align="center">✨ Code. Create. Innovate. Repeat.</h3>
+<h4 align="center">Thanks for visiting my profile! 💜</h4>
+ously learning new technologies and improving my development skills.
 - 💻 Exploring Frontend Development, Backend Development and AI-powered applications.
 - 🚀 Enjoy turning creative ideas into functional projects.
 - 🎯 Goal: Become a skilled Software Engineer and contribute to innovative real-world solutions.

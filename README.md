@@ -6,7 +6,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=false&vCenter=true&width=650&lines=Passionate+About+Technology+%26+Innovation;Frontend+%7C+Backend+%7C+AI-Powered+Applications;Building+Practical+%26+Meaningful+Software)](https://github.com/adiii-design)
 
-![Profile Views](https://komarev.com/ghpvc/?username=adiii-design&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge) ![Status](https://img.shields.io/badge/Focus-Full--Stack_%26_AI-1A1B27?style=for-the-badge&color=4C1D95) ![Year](https://img.shields.io/badge/B.E._Computer_Engineering-2nd_Year-1A1B27?style=for-the-badge&color=1A1B27)
+![Profile Views](https://komarev.com/ghpvc/?username=adiii-design&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge) ![Status](https://img.shields.io/badge/Focus-Full--Stack_%26_AI-1A1B27?style=for-the-badge&color=4C1D95)
 
 ---
 

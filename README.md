@@ -227,8 +227,6 @@
 <!-- SECTION 11: CLOSING SECTION -->
 <div align="center">
 
-### Code. Create. Innovate. Repeat.
-
 *Always learning, always building, and always exploring what's possible with technology.*
 
 Thank you for visiting my GitHub profile.

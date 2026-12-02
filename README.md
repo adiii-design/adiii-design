@@ -53,24 +53,7 @@
 ## Tech Stack
 
 <div align="center">
-
-**Programming Languages**  
-![C, Python, Java, JavaScript](https://skillicons.dev/icons?i=c,py,java,js&theme=dark)
-
-**Frontend Development**  
-![HTML5, CSS3, JavaScript](https://skillicons.dev/icons?i=html,css,js&theme=dark)
-
-**Backend Development**  
-![Python, Flask](https://skillicons.dev/icons?i=py,flask&theme=dark)
-
-**Database**  
-![PostgreSQL](https://skillicons.dev/icons?i=postgres&theme=dark)
-
-**Development Tools**  
-![Git, GitHub, VS Code](https://skillicons.dev/icons?i=git,github,vscode&theme=dark)
-
-<br />
-
+  
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)

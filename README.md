@@ -33,6 +33,26 @@
 
 ---
 
+<!-- 3. DEVELOPER SNAPSHOT -->
+## Developer Snapshot
+
+```javascript
+const developerProfile = {
+  name: "Aditi Khandu Sasane",
+  role: "Computer Engineering Student",
+  identity: "Aspiring Software Developer | AI & Full-Stack Development Enthusiast",
+  developmentFocus: [
+    "Software Development",
+    "AI Applications",
+    "Full-Stack Web Development"
+  ],
+  learningMindset: "Continuous learning and solving real-world problems through code",
+  currentProjects: ["VenueVault", "CivicLens-ai"]
+};
+```
+
+---
+
 <!-- 4. CONNECT WITH ME -->
 ## Connect With Me
 
@@ -127,15 +147,7 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="middle">
-      <img src="https://github-readme-stats-fast.vercel.app/api?username=adiii-design&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=13111C&title_color=8B5CF6&icon_color=22D3EE&text_color=CBD5E1&cache_seconds=1800&v=2" width="100%" alt="GitHub Statistics Card" />
-    </td>
-    <td width="50%" align="center" valign="middle">
       <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=adiii-design&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=13111C&title_color=8B5CF6&text_color=CBD5E1&cache_seconds=1800&v=2" width="100%" alt="Most Used Programming Languages Card" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=adiii-design&theme=tokyonight" width="100%" alt="GitHub Profile Summary Card" />
     </td>
     <td width="50%" align="center" valign="middle">
       <img src="https://streak-stats.demolab.com?user=adiii-design&theme=tokyonight&hide_border=true&background=13111C&ring=8B5CF6&fire=22D3EE&currStreakLabel=2DD4BF&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC" width="100%" alt="GitHub Contribution Streak Card" />

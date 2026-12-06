@@ -33,26 +33,6 @@
 
 ---
 
-<!-- 3. DEVELOPER SNAPSHOT -->
-## Developer Snapshot
-
-```javascript
-const developerProfile = {
-  name: "Aditi Khandu Sasane",
-  role: "Computer Engineering Student",
-  identity: "Aspiring Software Developer | AI & Full-Stack Development Enthusiast",
-  developmentFocus: [
-    "Software Development",
-    "AI Applications",
-    "Full-Stack Web Development"
-  ],
-  learningMindset: "Continuous learning and solving real-world problems through code",
-  currentProjects: ["VenueVault", "CivicLens-ai"]
-};
-```
-
----
-
 <!-- 4. CONNECT WITH ME -->
 ## Connect With Me
 

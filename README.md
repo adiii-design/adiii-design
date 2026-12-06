@@ -1,111 +1,87 @@
 <div align="center">
 
-<!-- 1. HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,40:4C1D95,75:8B5CF6,100:3B82F6&height=205&section=header&text=ADITI%20KHANDU%20SASANE&fontSize=38&fontColor=F8FAFC&fontAlignY=37&desc=Aspiring%20Software%20Developer%20%7C%20Computer%20Engineering%20Student%20%7C%20Technology%20Enthusiast&descSize=15&descAlignY=58&animation=fadeIn" width="100%" alt="ADITI KHANDU SASANE - Developer Banner" />
+<!-- 1. HEADER – HOLOGRAPHIC IDENTITY -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,35:6366F1,70:8B5CF6,100:22D3EE&height=210&section=header&text=ADITI%20KHANDU%20SASANE&fontSize=38&fontColor=F8FAFC&fontAlignY=37&desc=Aspiring%20Software%20Developer%20%7C%20AI%20%26%20Full-Stack%20Development%20Enthusiast&descSize=15&descAlignY=58&animation=fadeIn" width="100%" alt="Aditi Khandu Sasane - Holographic Developer Banner" />
+
+<a href="https://github.com/adiii-design">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=1000&color=22D3EE&center=true&vCenter=true&width=680&lines=Second-Year+Computer+Engineering+Student;AI+%26+Full-Stack+Development+Enthusiast;Building+Practical%2C+Real-World+Applications" alt="Animated developer tagline" />
+</a>
+
+<br />
+
+<img src="https://komarev.com/ghpvc/?username=adiii-design&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge" alt="GitHub Profile Views Counter" />
 
 </div>
 
-<!-- 2. ABOUT ME -->
+---
+
+<!-- 2. ABOUT ME – DEVELOPER INTRODUCTION -->
 ## About Me
 
 <table>
   <tr>
     <td width="60%" valign="top">
-      <p>Hello! I'm <strong>Aditi Khandu Sasane</strong>, a <strong>Computer Engineering Student</strong> passionate about software development, AI-powered applications, and emerging web technologies.</p>
-      <pre><code>const developer = {
-  name: "Aditi Khandu Sasane",
-  role: "Computer Engineering Student",
-  focus: ["Software Development", "Frontend", "Backend", "AI Applications"],
-  learning: ["System Design", "Full-Stack Architecture", "AI Integration"],
-  mindset: "Learning by building practical, real-world solutions"
-};</code></pre>
+      <p>Hello! I'm <strong>Aditi Khandu Sasane</strong>, a <strong>Computer Engineering Student</strong> passionate about software development, artificial intelligence, and full-stack web engineering.</p>
+      <p>I am building my skills across frontend and backend technologies with a focus on creating practical, real-world applications, strengthening problem-solving abilities, and learning continuously through hands-on projects.</p>
+      <ul>
+        <li><strong>Education:</strong> Computer Engineering Student</li>
+        <li><strong>Focus Areas:</strong> Software Development, AI Applications &amp; Full-Stack Web Development</li>
+        <li><strong>Approach:</strong> Continuous learning, clean code, and practical problem-solving</li>
+      </ul>
     </td>
     <td width="40%" align="center" valign="middle">
-      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="290" alt="Developer Workspace Illustration" />
+      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="290" alt="Developer Coding Workspace Illustration" />
     </td>
   </tr>
 </table>
 
-<p align="center"><em>"Turning complex ideas into clean, practical, and scalable software."</em></p>
+---
+
+<!-- 3. DEVELOPER SNAPSHOT -->
+## Developer Snapshot
+
+```javascript
+const developerProfile = {
+  name: "Aditi Khandu Sasane",
+  role: "Computer Engineering Student",
+  identity: "Aspiring Software Developer | AI & Full-Stack Development Enthusiast",
+  developmentFocus: [
+    "Software Development",
+    "AI Applications",
+    "Full-Stack Web Development"
+  ],
+  learningMindset: "Continuous learning and solving real-world problems through code",
+  currentProjects: ["VenueVault", "CivicLens-ai"]
+};
+```
 
 ---
 
-<!-- 3. CONNECT WITH ME -->
+<!-- 4. CONNECT WITH ME -->
 ## Connect With Me
 
 <div align="center">
 
-<a href="https://linkedin.com/in/aditi-sasane">
-  <img src="https://img.shields.io/badge/LinkedIn-aditi--sasane-3B82F6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
 <a href="https://github.com/adiii-design">
-  <img src="https://img.shields.io/badge/GitHub-adiii--design-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-adiii--design-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
+</a>
+<a href="https://linkedin.com/in/aditi-sasane">
+  <img src="https://img.shields.io/badge/LinkedIn-aditi--sasane-6366F1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
 </a>
 <a href="mailto:aditi.ksasane@gmail.com">
-  <img src="https://img.shields.io/badge/Email-aditi.ksasane%40gmail.com-14B8A6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-aditi.ksasane%40gmail.com-2DD4BF?style=for-the-badge&logo=gmail&logoColor=080B16" alt="Email Aditi Khandu Sasane" />
 </a>
 
 </div>
 
 ---
 
-<!-- 4. TECH STACK -->
-## Tech Stack
+<!-- 5. TECHNOLOGY ARSENAL -->
+## Technology Arsenal
 
 <div align="center">
 
-**Languages**
-
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Web & Backend**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-
-**Database & Tools**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-</div>
-
----
-
-<!-- 5. GITHUB ANALYTICS DASHBOARD -->
-## GitHub Analytics Dashboard
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/8B5CF6/adiii-design" width="100%" alt="GitHub Contribution Graph" />
-
-<br />
-
-<table>
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <img src="https://github-readme-stats-fast.vercel.app/api?username=adiii-design&show_icons=true&theme=tokyonight&hide_border=true&bg_color=13111C&title_color=A78BFA&icon_color=2DD4BF&text_color=E2E8F0" width="100%" alt="GitHub Statistics" />
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=adiii-design&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=13111C&title_color=A78BFA&text_color=E2E8F0" width="100%" alt="Most Used Programming Languages" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=adiii-design&theme=tokyonight" width="100%" alt="Commit Activity and Profile Overview" />
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <img src="https://streak-stats.demolab.com?user=adiii-design&theme=tokyonight&hide_border=true&background=13111C&ring=8B5CF6&fire=3B82F6&currStreakLabel=2DD4BF&sideLabels=E2E8F0&currStreakNum=F8FAFC&sideNums=F8FAFC" width="100%" alt="GitHub Contribution Streak" />
-    </td>
-  </tr>
-</table>
+<img src="https://skillicons.dev/icons?i=c,py,java,js,html,css,nodejs,flask,postgres,mongodb,git,github,vscode" alt="Technology Arsenal: C, Python, Java, JavaScript, HTML, CSS, Node.js, Flask, PostgreSQL, MongoDB, Git, GitHub, VS Code" />
 
 </div>
 
@@ -117,31 +93,31 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>VenueVault</h3>
+      <h3>01 &mdash; VenueVault</h3>
       <p>
         <a href="https://github.com/adiii-design/VenueVault">
-          <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=adiii-design&repo=VenueVault&theme=tokyonight&hide_border=true&bg_color=13111C&title_color=A78BFA&icon_color=2DD4BF&text_color=E2E8F0" width="100%" alt="VenueVault Repository Card" />
+          <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=adiii-design&repo=VenueVault&theme=tokyonight&hide_border=true&bg_color=13111C&title_color=8B5CF6&icon_color=22D3EE&text_color=CBD5E1" width="100%" alt="VenueVault GitHub Repository Card" />
         </a>
       </p>
-      <p>Smart event ticketing and venue management platform featuring event discovery, intelligent seat booking, priority-based waiting lists, digital QR tickets, and organizer analytics.</p>
+      <p><strong>Smart Event Ticketing and Venue Management Platform</strong> featuring event discovery, seat booking, priority-based waiting lists, digital QR tickets, and organizer analytics.</p>
       <p><strong>Tech Stack:</strong> Python, JavaScript, HTML5, CSS3, C, Node.js</p>
       <p>
         <a href="https://github.com/adiii-design/VenueVault">
-          <img src="https://img.shields.io/badge/Repository-VenueVault-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="VenueVault Repository" />
+          <img src="https://img.shields.io/badge/View_Repository-VenueVault-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="VenueVault Repository Link" />
         </a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>CivicLens-ai</h3>
+      <h3>02 &mdash; CivicLens AI</h3>
       <p>
         <a href="https://github.com/adiii-design/CivicLens-ai">
-          <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=adiii-design&repo=CivicLens-ai&theme=tokyonight&hide_border=true&bg_color=13111C&title_color=A78BFA&icon_color=2DD4BF&text_color=E2E8F0" width="100%" alt="CivicLens-ai Repository Card" />
+          <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=adiii-design&repo=CivicLens-ai&theme=tokyonight&hide_border=true&bg_color=13111C&title_color=8B5CF6&icon_color=22D3EE&text_color=CBD5E1" width="100%" alt="CivicLens-ai GitHub Repository Card" />
         </a>
       </p>
-      <p>AI-powered civic technology application.</p>
+      <p><strong>AI-Powered Civic Technology Application</strong> designed to support civic engagement and intelligent public-utility workflows.</p>
       <p>
         <a href="https://github.com/adiii-design/CivicLens-ai">
-          <img src="https://img.shields.io/badge/Repository-CivicLens--ai-14B8A6?style=for-the-badge&logo=github&logoColor=white" alt="CivicLens-ai Repository" />
+          <img src="https://img.shields.io/badge/View_Repository-CivicLens--ai-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="CivicLens-ai Repository Link" />
         </a>
       </p>
     </td>
@@ -150,8 +126,40 @@
 
 ---
 
-<!-- 7. GITHUB TROPHIES -->
-## GitHub Trophies
+<!-- 7. GITHUB ANALYTICS DASHBOARD -->
+## GitHub Analytics Dashboard
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/8B5CF6/adiii-design" width="100%" alt="Aditi Khandu Sasane GitHub Contribution Activity Graph" />
+
+<br />
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <img src="https://github-readme-stats-fast.vercel.app/api?username=adiii-design&show_icons=true&theme=tokyonight&hide_border=true&bg_color=13111C&title_color=8B5CF6&icon_color=22D3EE&text_color=CBD5E1" width="100%" alt="GitHub Statistics Card" />
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=adiii-design&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=13111C&title_color=8B5CF6&text_color=CBD5E1" width="100%" alt="Most Used Programming Languages Card" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=adiii-design&theme=tokyonight" width="100%" alt="GitHub Profile Summary Card" />
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img src="https://streak-stats.demolab.com?user=adiii-design&theme=tokyonight&hide_border=true&background=13111C&ring=8B5CF6&fire=22D3EE&currStreakLabel=2DD4BF&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC" width="100%" alt="GitHub Contribution Streak Card" />
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---
+
+<!-- 8. GITHUB ACHIEVEMENTS -->
+## GitHub Achievements
 
 <div align="center">
 
@@ -161,9 +169,20 @@
 
 ---
 
-<!-- 8. FOOTER -->
+<!-- 9. FUTURE GOALS -->
+## Future Goals
+
 <div align="center">
-  <p><strong>Thanks for visiting my profile!</strong></p>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,35:8B5CF6,70:4C1D95,100:0B0F19&height=115&section=footer&text=Code.%20Create.%20Innovate.%20Repeat.&fontSize=18&fontColor=F8FAFC&fontAlignY=70" width="100%" alt="Footer Banner" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=2DD4BF&center=true&vCenter=true&width=620&lines=Building+innovative+software+solutions;Exploring+artificial+intelligence;Improving+full-stack+development+skills;Strengthening+problem-solving+abilities;Turning+ideas+into+real-world+applications" alt="Future Goals Typing Animation" />
+
 </div>
 
+---
+
+<!-- 10. FOOTER – HOLOGRAPHIC FINISH -->
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,35:8B5CF6,70:6366F1,100:080B16&height=120&section=footer&text=LEARN%20%E2%80%A2%20BUILD%20%E2%80%A2%20INNOVATE&fontSize=18&fontColor=F8FAFC&fontAlignY=70&animation=fadeIn" width="100%" alt="Holographic Footer Banner" />
+
+</div>

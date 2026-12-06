@@ -1,16 +1,12 @@
 <div align="center">
-
-<!-- 1. HEADER – HOLOGRAPHIC IDENTITY -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,35:6366F1,70:8B5CF6,100:22D3EE&height=210&section=header&text=ADITI%20KHANDU%20SASANE&fontSize=38&fontColor=F8FAFC&fontAlignY=37&desc=Aspiring%20Software%20Developer%20%7C%20AI%20%26%20Full-Stack%20Development%20Enthusiast&descSize=15&descAlignY=58&animation=fadeIn" width="100%" alt="Aditi Khandu Sasane - Holographic Developer Banner" />
-
-<a href="https://github.com/adiii-design">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=1000&color=22D3EE&center=true&vCenter=true&width=680&lines=Second-Year+Computer+Engineering+Student;AI+%26+Full-Stack+Development+Enthusiast;Building+Practical%2C+Real-World+Applications" alt="Animated developer tagline" />
-</a>
-
-<br />
-
-<img src="https://komarev.com/ghpvc/?username=adiii-design&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge" alt="GitHub Profile Views Counter" />
-
+  <!-- 1. HEADER – HOLOGRAPHIC IDENTITY -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,35:6366F1,70:8B5CF6,100:22D3EE&height=210&section=header&text=ADITI%20KHANDU%20SASANE&fontSize=38&fontColor=F8FAFC&fontAlignY=37&desc=Aspiring%20Software%20Developer%20%7C%20AI%20%26%20Full-Stack%20Development%20Enthusiast&descSize=15&descAlignY=58&animation=fadeIn" width="100%" alt="Aditi Khandu Sasane - Holographic Developer Banner" />
+  <br />
+  <a href="https://github.com/adiii-design">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=1000&color=22D3EE&center=true&vCenter=true&width=680&lines=Computer+Engineering+Student;AI+%26+Full-Stack+Development+Enthusiast;Building+Practical%2C+Real-World+Applications" alt="Animated developer tagline" />
+  </a>
+  <br />
+  <img src="https://komarev.com/ghpvc/?username=adiii-design&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge" alt="GitHub Profile Views Counter" />
 </div>
 
 ---
@@ -81,7 +77,19 @@ const developerProfile = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,py,java,js,html,css,nodejs,flask,postgres,mongodb,git,github,vscode" alt="Technology Arsenal: C, Python, Java, JavaScript, HTML, CSS, Node.js, Flask, PostgreSQL, MongoDB, Git, GitHub, VS Code" />
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 </div>
 

@@ -147,10 +147,10 @@ const developerProfile = {
 <table>
   <tr>
     <td width="50%" align="center" valign="middle">
-      <img src="https://github-readme-stats-fast.vercel.app/api?username=adiii-design&show_icons=true&theme=tokyonight&hide_border=true&bg_color=13111C&title_color=8B5CF6&icon_color=22D3EE&text_color=CBD5E1" width="100%" alt="GitHub Statistics Card" />
+      <img src="https://github-readme-stats-fast.vercel.app/api?username=adiii-design&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=13111C&title_color=8B5CF6&icon_color=22D3EE&text_color=CBD5E1&cache_seconds=1800&v=2" width="100%" alt="GitHub Statistics Card" />
     </td>
     <td width="50%" align="center" valign="middle">
-      <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=adiii-design&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=13111C&title_color=8B5CF6&text_color=CBD5E1" width="100%" alt="Most Used Programming Languages Card" />
+      <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=adiii-design&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=13111C&title_color=8B5CF6&text_color=CBD5E1&cache_seconds=1800&v=2" width="100%" alt="Most Used Programming Languages Card" />
     </td>
   </tr>
   <tr>

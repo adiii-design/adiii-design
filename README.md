@@ -96,7 +96,7 @@ const developerProfile = {
       <h3>02 &mdash; CivicLens AI</h3>
       <p>
         <a href="https://github.com/adiii-design/CivicLens-ai">
-          <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=adiii-design&repo=CivicLens-ai&theme=tokyonight&hide_border=true&bg_color=13111C&title_color=8B5CF6&icon_color=22D3EE&text_color=CBD5E1" width="100%" alt="CivicLens-ai GitHub Repository Card" />
+          <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=adiii-design&repo=CivicLens-ai&theme=tokyonight&hide_border=true&bg_color=13111C&title_color=8B5CF6&icon_color=22D3EE&text_color=CBD5E1&cache_seconds=1800&v=2" width="100%" alt="CivicLens-ai GitHub Repository Card" />
         </a>
       </p>
       <p><strong>AI-Powered Civic Issue Reporting &amp; Transparency Platform</strong> featuring guided complaint submission, real-time tracking IDs, geospatial hotspot analytics, priority recommendations, and an admin operations console.</p>
